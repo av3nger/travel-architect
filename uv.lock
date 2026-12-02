@@ -280,7 +280,7 @@ wheels = [
 ]
 
 [[package]]
-name = "travel-architect-lab"
+name = "travel-architect"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
