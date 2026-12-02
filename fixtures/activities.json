@@ -1,0 +1,10 @@
+[
+  {"id":"museum","name":"Harbor Museum","district":"central","category":"culture","duration_min":90,"cost_cents":1800,"opens":600,"closes":960,"weekdays":[1,2,3,4,5,6],"step_free":true},
+  {"id":"garden","name":"Botanic Garden","district":"waterfront","category":"nature","duration_min":90,"cost_cents":0,"opens":540,"closes":1020,"weekdays":[0,1,2,3,4,5,6],"step_free":true},
+  {"id":"gallery","name":"Design Gallery","district":"central","category":"culture","duration_min":60,"cost_cents":1000,"opens":600,"closes":990,"weekdays":[0,1,2,3,4,5,6],"step_free":true},
+  {"id":"market","name":"Harbor Market","district":"waterfront","category":"food","duration_min":60,"cost_cents":0,"opens":540,"closes":720,"weekdays":[5,6],"step_free":true},
+  {"id":"observatory","name":"Hill Observatory","district":"hills","category":"science","duration_min":120,"cost_cents":2500,"opens":780,"closes":1020,"weekdays":[2,3,4,5,6],"step_free":false},
+  {"id":"walk","name":"Clifftop Walk","district":"hills","category":"nature","duration_min":120,"cost_cents":0,"opens":540,"closes":1020,"weekdays":[0,1,2,3,4,5,6],"step_free":false},
+  {"id":"aquarium","name":"Harbor Aquarium","district":"waterfront","category":"science","duration_min":120,"cost_cents":3000,"opens":600,"closes":1020,"weekdays":[0,1,2,3,4,5,6],"step_free":true},
+  {"id":"workshop","name":"Ceramics Workshop","district":"central","category":"culture","duration_min":180,"cost_cents":4500,"opens":600,"closes":900,"weekdays":[5,6],"step_free":true}
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "museum",
+    "name": "Harbor Museum",
+    "district": "central",
+    "category": " CULTURE ",
+    "duration_min": "90",
+    "cost_cents": 1800,
+    "opens": 600,
+    "closes": 960,
+    "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "step_free": true
+  },
+  {
+    "id": "garden",
+    "name": "Botanic Garden",
+    "district": "waterfront",
+    "category": "nature",
+    "duration_min": 90,
+    "cost_cents": -100,
+    "opens": 540,
+    "closes": 1020,
+    "weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "step_free": true
+  },
+  {
+    "id": "gallery",
+    "name": "Design Gallery",
+    "district": "central",
+    "category": "culture",
+    "duration_min": 60,
+    "cost_cents": 1000,
+    "opens": 600,
+    "closes": 500,
+    "weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "step_free": true
+  }
+]

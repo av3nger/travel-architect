@@ -1,0 +1,12 @@
+{
+  "destination": "Harbor City",
+  "start_date": "2027-01-12",
+  "days": 2,
+  "travelers": 2,
+  "budget_cents": 12000,
+  "interests": [
+    "culture",
+    "nature"
+  ],
+  "step_free_required": true
+}
